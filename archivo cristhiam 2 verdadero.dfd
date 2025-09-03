@@ -1,0 +1,33 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+50
+"si un profe gana 2.000.000 en su sueldo cada mes"
+4
+1
+36
+"cuanto gana el profesor en  2 años"
+6
+3
+1
+a
+7
+2000000
+1
+b
+2
+24
+1
+c
+5
+(a*b)
+4
+1
+27
+"el profe gana en total ",c
+1

@@ -1,0 +1,33 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+89
+"si un avion recorre cada dia una distancia de una ciudad a otra con esa cantidad de km "
+5
+1
+2
+a 
+4
+1
+26
+"en esta cantidad de dias"
+5
+1
+1
+b
+6
+1
+1
+c
+5
+(a*b)
+4
+1
+36
+" el avion recorre un total ",c,"km"
+1
